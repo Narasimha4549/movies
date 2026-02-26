@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movies</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark">
+
+<header>
+<h1>🎬 Movies Hub</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="movies.html">Movies</a>
+</nav>
+</header>
+
+<section class="center">
+
+<h2>Select Platform</h2>
+
+<div class="movie-buttons">
+<button class="movie-btn telegram" onclick="goTelegram()">📲 Telegram Movies</button>
+<button class="movie-btn terabox" onclick="goTeraBox()">☁️ TeraBox Movies</button>
+</div>
+
+</section>
+<section class="center">
+
+<h2>Select Language / Type</h2>
+
+<div class="categories">
+
+<button class="cat telugu" onclick="openCategory('telugu')">🎬 Telugu Movies</button>
+
+<button class="cat tamil" onclick="openCategory('tamil')">🔥 Tamil Movies</button>
+
+<button class="cat hindi" onclick="openCategory('hindi')">🎭 Hindi Movies</button>
+
+<button class="cat web" onclick="openCategory('web')">📺 Web Series</button>
+
+<button class="cat k4" onclick="openCategory('4k')">💎 4K UHD Movies</button>
+
+</div>
+
+</section>
+<section class="search-box">
+<input type="text" id="search" placeholder="Search movie name..." onkeyup="searchMovie()">
+</section>
+
+<section class="movie-grid" id="movieGrid">
+
+<div class="movie-card" onclick="openMovie('https://www.youtube.com/watch?v=4GPvYMKtrtI')">
+<img src="https://upload.wikimedia.org/wikipedia/en/6/6f/Salaar_Part_1_%E2%80%93_Ceasefire.jpg">
+<h3>Salaar</h3>
+</div>
+
+<div class="movie-card" onclick="openMovie('https://www.youtube.com/watch?v=NgBoMJy386M')">
+<img src="https://upload.wikimedia.org/wikipedia/en/d/d7/RRR_Poster.jpg">
+<h3>RRR</h3>
+</div>
+
+<div class="movie-card" onclick="openMovie('https://www.youtube.com/watch?v=Q1NKMPhP8PY')">
+<img src="https://upload.wikimedia.org/wikipedia/en/9/9c/Pushpa_-_The_Rise_%282021_film%29.jpg">
+<h3>Pushpa The Rise</h3>
+</div>
+
+<div class="movie-card" onclick="openMovie('https://www.youtube.com/watch?v=BfCIPsEGAS8')">
+<img src="https://upload.wikimedia.org/wikipedia/en/8/8c/Kalki_2898_AD.jpg">
+<h3>Kalki 2898 AD</h3>
+</div>
+
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
